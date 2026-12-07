@@ -1,5 +1,5 @@
 # Đặt khung giờ sạc cho đội xe và mở bảng tóm tắt từ đáy màn hình
-[XEM BÀI LÀM Ở ĐÂY](https://www.figma.com/design/j47rqclupARKGLef473ZL5/Untitled?node-id=0-1&t=CwOb2g3PblKbPLpe-1)
+[XEM BÀI LÀM Ở ĐÂY](https://www.figma.com/design/j47rqclupARKGLef473ZL5/HCM-KS26-CNTT1_IT103_Session07_Ex03?node-id=0-1&t=FqdryD1DNGAz6FBR-1)
 
 ### Ảnh màn hình sau bước 1
 <img width="356" height="477" alt="image" src="https://github.com/user-attachments/assets/e3b5682e-5b52-4d74-bdb2-7adf535a737f" />
